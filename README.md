@@ -5,3 +5,10 @@
 Для просмотра откройте `index.html` в браузере.
 
 https://github.com/sttimofey2007-beep/ono-tebe-nado-ad
+
+## Структура
+
+- `index.html` — семантическая разметка главной страницы.
+- `styles/global.css` — общие стили из заготовки.
+- `styles/style.css` — сетка, обложка, карточки и подвал.
+- `fonts/` и `images/` — ресурсы проекта.
