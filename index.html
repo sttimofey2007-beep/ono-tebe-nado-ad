@@ -5,6 +5,125 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Оно тебе надо — аукцион вещей, в которые никто не верил</title>
+    <link rel="stylesheet" href="./fonts/fonts.css" />
+    <link rel="stylesheet" href="./styles/global.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
   </head>
-  <body></body>
+  <body>
+    <header class="header" id="top">
+      <nav class="header__menu" aria-label="Основное меню">
+        <ul class="header__links-list">
+          <li class="header__links-list-item header__links-list-item_no-bullit">
+            <a class="header__link header__link_active" href="#top" aria-current="page">главная</a>
+          </li>
+          <li class="header__links-list-item">
+            <a class="header__link" href="#lots">посмотреть лоты</a>
+          </li>
+          <li class="header__links-list-item">
+            <a class="header__link" href="#about">об аукционе</a>
+          </li>
+        </ul>
+      </nav>
+      <a class="header__logo">
+        <img class="header__logo-image" src="./images/logo-black.svg" alt="Оно тебе надо" />
+      </a>
+      <address class="address header__address">
+        <a href="tel:+99995555555">+9 999 555 5555</a>
+        <a href="mailto:info@sobaka.ge">info@sobaka.ge</a>
+        <p>наб. Принсенграхт 263-265, Амстердам</p>
+      </address>
+    </header>
+    <main>
+      <section class="cover" aria-labelledby="cover-title">
+        <div class="overlay"></div>
+        <h1 class="cover__title" id="cover-title">
+          <span class="aligned-text aligned-text_left">о<span class="letter-spacing-extended">н</span><span class="no-letter-spacing">о</span></span>
+          <span class="aligned-text aligned-text_center">те<span class="letter-spacing-extended">б</span><span class="no-letter-spacing">е</span></span>
+          <span class="aligned-text aligned-text_right"><span class="letter-spacing-extended">н</span>ад<span class="no-letter-spacing">о</span></span>
+        </h1>
+        <div class="cover__description">
+          <p class="cover__description-text">Аукцион вещей, в которые никто не верил</p>
+          <button class="bet-button" type="button">Сделать ставку</button>
+        </div>
+      </section>
+      <section class="lots" id="lots" aria-labelledby="lots-heading">
+        <h2 class="lots__heading" id="lots-heading">Лоты</h2>
+        <ul class="lots__card-list">
+          <li class="lots__card-list-item">
+            <a class="card-link" href="#lots">
+              <article class="card card_type_film">
+                <div class="overlay"></div>
+                <h3 class="card__title">Фильм режиссёра, который бросил киношколу</h3>
+                <p class="card__text">Не просто бросил, а ушёл с первой лекции. Кто бы мог подумать, что такое начало приведёт к созданию фильма, который стал культовым?</p>
+              </article>
+            </a>
+          </li>
+          <li class="lots__card-list-item">
+            <a class="card-link" href="#lots">
+              <article class="card card_type_book">
+                <div class="overlay"></div>
+                <h3 class="card__title">Книга, где описан один скучный день из жизни рекламного агента</h3>
+                <p class="card__text">Объёмом почти в тысячу страниц. Кажется, что такой сюжет не сможет заинтересовать читателя. Но этот роман изменил историю литературы.</p>
+              </article>
+            </a>
+          </li>
+          <li class="lots__card-list-item">
+            <a class="card-link" href="#lots">
+              <article class="card card_type_picture">
+                <div class="overlay"></div>
+                <h3 class="card__title">Картина, которую повторит даже 5-летний сын маминой подруги</h3>
+                <p class="card__text">Несколько геометрических фигур и ярких цветов. Зато сегодня эта работа считается одним из важнейших произведений искусства.</p>
+              </article>
+            </a>
+          </li>
+        </ul>
+        <a class="lots__look-more-link" href="#lots">посмотреть больше</a>
+      </section>
+      <section class="about" id="about" aria-labelledby="about-title">
+        <div class="about__column">
+          <div class="about__logo">
+            <img class="about__logo-image" src="./images/logo-white.svg" alt="Оно тебе надо" />
+          </div>
+        </div>
+        <div class="about__column">
+          <h2 class="about__title" id="about-title">Об аукционе</h2>
+          <div class="about__text">
+            <p>Здесь вы не встретите очередное собрание дорогих вещей. На этом аукционе представлены произведения, которые в своё время недооценили. Их авторы рискнули и всё равно довели начатое до конца.</p>
+            <p>То, что казалось неудачей, стало частью истории искусства. Поэтому мы собираем вещи с необычной судьбой: книги, фильмы, картины, в которые сначала никто не верил. Может быть, именно они окажутся тем, что вам надо.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <address class="address">
+        <a href="tel:+99995555555">+9 999 555 5555</a>
+        <a href="mailto:info@sobaka.ge">info@sobaka.ge</a>
+        <p>наб. Принсенграхт 263-265, Амстердам</p>
+      </address>
+      <nav class="footer__menu" aria-label="Меню в подвале">
+        <ul class="footer__menu-list">
+          <li class="footer__menu-list-item"><a class="footer__menu-link footer__menu-link_active" href="#top">главная</a></li>
+          <li class="footer__menu-list-item"><a class="footer__menu-link" href="#lots">посмотреть лоты</a></li>
+          <li class="footer__menu-list-item"><a class="footer__menu-link" href="#about">об аукционе</a></li>
+        </ul>
+      </nav>
+      <ul class="footer__social-list">
+        <li class="footer__social-list-item">
+          <a class="footer__social-link" href="https://www.youtube.com/">
+            <img class="footer__social-icon" src="./images/yt.svg" alt="YouTube" />
+          </a>
+        </li>
+        <li class="footer__social-list-item">
+          <a class="footer__social-link" href="https://vk.com/">
+            <img class="footer__social-icon" src="./images/vk.svg" alt="ВКонтакте" />
+          </a>
+        </li>
+        <li class="footer__social-list-item">
+          <a class="footer__social-link" href="https://www.pinterest.com/">
+            <img class="footer__social-icon" src="./images/pinterest.svg" alt="Pinterest" />
+          </a>
+        </li>
+      </ul>
+    </footer>
+  </body>
 </html>
